@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Illustration of Meridian CRM Studio: a desktop-style Angular workbench with a customer explorer tree, editor tabs, a property sheet and an Output window showing a plugin installed at runtime.">
+  <defs>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif}
+      .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}
+      .row{opacity:0;animation:in .3s ease-out forwards}
+      @keyframes in{to{opacity:1}}
+      .sel{animation:sel 6s ease-in-out infinite}
+      @keyframes sel{0%,30%{transform:translateY(0)}35%,65%{transform:translateY(26px)}70%,100%{transform:translateY(0)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.sel,.cur{animation:none}}
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a5cff"/><stop offset="1" stop-color="#0838a8"/></linearGradient>
+    <clipPath id="win"><rect x="40" y="36" width="1120" height="488" rx="12"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#fff"><path d="M0 140H1200M0 280H1200M0 420H1200M300 0V560M600 0V560M900 0V560"/></g>
+  <rect x="44" y="44" width="1120" height="488" rx="12" fill="#000" opacity=".25"/>
+
+  <g clip-path="url(#win)">
+    <rect x="40" y="36" width="1120" height="488" fill="#f6f7f9"/>
+    <!-- title bar -->
+    <rect x="40" y="36" width="1120" height="34" fill="#e9ecf1"/>
+    <circle cx="62" cy="53" r="6" fill="#ff5f57"/><circle cx="82" cy="53" r="6" fill="#febc2e"/><circle cx="102" cy="53" r="6" fill="#28c840"/>
+    <text x="600" y="58" text-anchor="middle" class="t" font-size="13" font-weight="600" fill="#333a45">Meridian CRM Studio</text>
+    <!-- menu + toolbar -->
+    <rect x="40" y="70" width="1120" height="56" fill="#ffffff"/>
+    <text x="56" y="90" class="t" font-size="13" fill="#333a45" word-spacing="14">File  Edit  View  Navigate  Window  Tools  Plugins  Help</text>
+    <g fill="#d6dbe3"><rect x="56" y="100" width="18" height="18" rx="4"/><rect x="80" y="100" width="18" height="18" rx="4"/><rect x="104" y="100" width="18" height="18" rx="4"/><rect x="136" y="100" width="18" height="18" rx="4"/><rect x="160" y="100" width="18" height="18" rx="4"/></g>
+    <rect x="880" y="98" width="264" height="22" rx="6" fill="#f0f2f5" stroke="#d6dbe3"/>
+    <text x="892" y="113" class="t" font-size="12" fill="#7a8494">Quick Search (Ctrl+I)</text>
+    <line x1="40" y1="126" x2="1160" y2="126" stroke="#dde1e7"/>
+
+    <!-- explorer -->
+    <rect x="40" y="126" width="250" height="278" fill="#fbfcfd"/>
+    <rect x="40" y="126" width="250" height="26" fill="#eef1f5"/>
+    <text x="52" y="144" class="t" font-size="12.5" font-weight="700" fill="#333a45">Customers</text>
+    <text x="150" y="144" class="t" font-size="12.5" fill="#8a93a3">Products  Orders</text>
+    <g class="sel"><rect x="44" y="185" width="242" height="24" rx="4" fill="#0a5cff" opacity=".14"/></g>
+    <g class="t" font-size="13" fill="#333a45">
+      <text x="54" y="174" class="row" style="animation-delay:.1s">▾ ▣ Enterprise</text>
+      <text x="74" y="202" class="row" style="animation-delay:.2s">● Acme Corporation</text>
+      <text x="74" y="228" class="row" style="animation-delay:.3s">● Globex Industries</text>
+      <text x="74" y="254" class="row" style="animation-delay:.4s">● Initech Ltd.</text>
+      <text x="54" y="282" class="row" style="animation-delay:.5s">▾ ▣ Mid-market</text>
+      <text x="74" y="310" class="row" style="animation-delay:.6s">● Umbrella Retail</text>
+      <text x="74" y="336" class="row" style="animation-delay:.7s">● Stark Logistics</text>
+      <text x="54" y="364" class="row" style="animation-delay:.8s">▸ ▣ Prospects</text>
+    </g>
+    <line x1="290" y1="126" x2="290" y2="404" stroke="#dde1e7"/>
+
+    <!-- editor -->
+    <rect x="290" y="126" width="600" height="26" fill="#eef1f5"/>
+    <rect x="290" y="126" width="170" height="26" fill="#ffffff"/>
+    <rect x="290" y="126" width="170" height="3" fill="#0a5cff"/>
+    <text x="304" y="144" class="t" font-size="12.5" font-weight="600" fill="#333a45">Acme Corporation ✕</text>
+    <text x="476" y="144" class="t" font-size="12.5" fill="#8a93a3">Order #1042 ✕</text>
+    <text x="580" y="144" class="t" font-size="12.5" fill="#8a93a3">Sales Dashboard ✕</text>
+    <rect x="290" y="152" width="600" height="252" fill="#ffffff"/>
+    <g class="t" font-size="12" fill="#8a93a3"><text x="310" y="178">Form</text><text x="352" y="178">Source</text><text x="404" y="178">History</text></g>
+    <rect x="306" y="183" width="36" height="2" fill="#0a5cff"/>
+    <g class="t" font-size="13">
+      <g class="row" style="animation-delay:.9s"><text x="310" y="216" fill="#5a6474">Name</text><rect x="420" y="200" width="440" height="24" rx="5" fill="#f6f7f9" stroke="#dde1e7"/><text x="430" y="217" fill="#1d232c">Acme Corporation</text></g>
+      <g class="row" style="animation-delay:1s"><text x="310" y="252" fill="#5a6474">Segment</text><rect x="420" y="236" width="200" height="24" rx="5" fill="#f6f7f9" stroke="#dde1e7"/><text x="430" y="253" fill="#1d232c">Enterprise ▾</text></g>
+      <g class="row" style="animation-delay:1.1s"><text x="310" y="288" fill="#5a6474">Account owner</text><rect x="420" y="272" width="200" height="24" rx="5" fill="#f6f7f9" stroke="#dde1e7"/><text x="430" y="289" fill="#1d232c">R. Mehta</text></g>
+      <g class="row" style="animation-delay:1.2s"><text x="310" y="324" fill="#5a6474">Open orders</text>
+        <rect x="420" y="312" width="260" height="12" rx="6" fill="#eef1f5"/><rect x="420" y="312" width="182" height="12" rx="6" fill="#00a05a"/><text x="692" y="323" fill="#1d232c" font-weight="600">14 of 20</text></g>
+    </g>
+    <rect x="740" y="356" width="120" height="30" rx="6" fill="#0a5cff" class="row" style="animation-delay:1.3s"/>
+    <text x="800" y="376" text-anchor="middle" class="t row" font-size="13" font-weight="700" fill="#fff" style="animation-delay:1.3s">Save  Ctrl+S</text>
+    <line x1="890" y1="126" x2="890" y2="404" stroke="#dde1e7"/>
+
+    <!-- properties -->
+    <rect x="890" y="126" width="270" height="26" fill="#eef1f5"/>
+    <text x="902" y="144" class="t" font-size="12.5" font-weight="700" fill="#333a45">Properties</text>
+    <text x="984" y="144" class="t" font-size="12.5" fill="#8a93a3">Navigator</text>
+    <rect x="890" y="152" width="270" height="252" fill="#fbfcfd"/>
+    <g class="t" font-size="12.5">
+      <text x="902" y="176" font-weight="700" fill="#5a6474">▾ Customer</text>
+      <g fill="#5a6474"><text x="914" y="202">id</text><text x="914" y="228">segment</text><text x="914" y="254">country</text><text x="914" y="280">credit limit</text></g>
+      <g fill="#1d232c" class="m" font-size="12"><text x="1010" y="202">C-0007</text><text x="1010" y="228">ENTERPRISE</text><text x="1010" y="254">IN</text><text x="1010" y="280">₹ 50,00,000</text></g>
+      <text x="902" y="312" font-weight="700" fill="#5a6474">▾ Lookup</text>
+      <g fill="#1d232c" class="m" font-size="12"><text x="914" y="338">Openable</text><text x="914" y="362">Savable · Editable</text><text x="914" y="386">CustomerCookie</text></g>
+    </g>
+
+    <!-- output -->
+    <line x1="40" y1="404" x2="1160" y2="404" stroke="#dde1e7"/>
+    <rect x="40" y="404" width="1120" height="26" fill="#eef1f5"/>
+    <text x="52" y="422" class="t" font-size="12.5" font-weight="700" fill="#333a45">Output</text>
+    <text x="110" y="422" class="t" font-size="12.5" fill="#8a93a3">Notifications  Progress</text>
+    <rect x="40" y="430" width="1120" height="72" fill="#0f1420"/>
+    <g class="m" font-size="12.5">
+      <text x="56" y="450" fill="#7fb0ff" class="row" style="animation-delay:1.5s">[modules]  module graph resolved · 0 cycles · all provides/requires satisfied</text>
+      <text x="56" y="470" fill="#ffc94d" class="row" style="animation-delay:1.9s">[plugins]  fetching crm.reports@1.0.0 from catalogue :4311 (Native Federation)</text>
+      <text x="56" y="490" fill="#4ade80" class="row" style="animation-delay:2.4s">[plugins]  ✔ installed crm.reports · Sales Dashboard ready<tspan class="cur" fill="#e6edf3"> ▍</tspan></text>
+    </g>
+    <!-- status bar -->
+    <rect x="40" y="502" width="1120" height="22" fill="#0a5cff"/>
+    <text x="54" y="517" class="t" font-size="12" fill="#fff">Acme Corporation · saved</text>
+    <text x="1146" y="517" text-anchor="end" class="t" font-size="12" fill="#dbe6ff">Angular 22 · zoneless · signals</text>
+  </g>
+</svg>
