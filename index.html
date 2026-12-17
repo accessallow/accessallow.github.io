@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pankaj Tiwari · Principal Engineer</title>
+<meta name="claude:search" content="Personal portfolio site for a principal software engineer and full stack developer. Shows a metro-map style career line across four companies, flagship projects, open-source GitHub repositories with category filters, grouped technical skills and contact links. Clean white page with bold transit-line colours and a dark mode.">
+<meta name="description" content="Pankaj Tiwari: Principal Engineer and Full Stack Developer. 11.5 years building Java, Angular, Node.js and AWS platforms, now building AI agents with Claude Agent SDK and MCP.">
+<meta property="og:title" content="Pankaj Tiwari · Principal Engineer">
+<meta property="og:description" content="Java · Angular · Node.js · AWS CDK · AI agents. 11.5 years building platforms for scientific, telecom, manufacturing and media analytics clients.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5cff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='white'%3EPT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#e9edf3);--mute:light-dark(#5a6270,#9aa4b2);
+--line:light-dark(#e3e6eb,#252b35);--card:light-dark(#f5f7fa,#151a22);--stn:light-dark(#ffffff,#0e1116);
+--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--black:light-dark(#111418,#e9edf3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+code,.mono{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:18px;max-width:62ch;margin-top:12px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:17px}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--blue);color:#fff;font-style:normal;font-size:14px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;white-space:nowrap}
+nav ul a:hover{color:var(--ink);background:var(--card)}
+@media(max-width:760px){nav ul li.opt{display:none}}
+
+/* hero */
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02}
+.role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin-top:14px}
+.role span{color:var(--mute);font-weight:500}
+.hero .lede{margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);font-size:15.5px}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stats div{background:var(--bg);padding:18px 20px}
+.stats b{display:block;font-size:clamp(32px,4vw,46px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.stats span{color:var(--mute);font-size:14.5px}
+.stats div:nth-child(1) b{color:var(--blue)}.stats div:nth-child(2) b{color:var(--red)}
+.stats div:nth-child(3) b{color:var(--green)}.stats div:nth-child(4) b{color:#d89a00}
+@media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+
+/* metro */
+.metro{margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.metro .wrap{padding:8px 0}
+#map{display:block;width:100%;height:auto;overflow:visible}
+#map text{font-family:Figtree,system-ui,sans-serif;fill:var(--ink)}
+#map .yr{font-family:"JetBrains Mono",monospace;font-size:12.5px;fill:var(--mute)}
+#map .co{font-weight:800;font-size:16px}
+#map .cl{font-size:13.5px;fill:var(--mute)}
+#map a:hover .co{text-decoration:underline}
+.legend-note{font-size:13.5px;color:var(--mute);padding:0 0 10px}
+
+/* experience */
+.xp{display:grid;gap:clamp(28px,4vw,48px);margin-top:36px}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(16px,3vw,48px);padding-top:28px;border-top:6px solid var(--c)}
+.job .meta h3{font-size:26px}
+.job .meta .when{font-family:"JetBrains Mono",monospace;font-size:13.5px;color:var(--mute);margin-top:6px}
+.job .meta .who{margin-top:10px;font-weight:600}
+.job .meta .who span{display:block;color:var(--mute);font-weight:500;font-size:15px}
+.job .sum{font-size:17px}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
+.pj{background:var(--card);border-radius:12px;padding:18px}
+.pj h4{margin:0 0 6px;font-size:17px;font-weight:700;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pj h4 em{font-style:normal;font-size:12.5px;font-weight:700;color:#fff;background:var(--c);padding:2px 8px;border-radius:99px}
+.pj p{font-size:15px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags span{font-family:"JetBrains Mono",monospace;font-size:12.5px;padding:3px 8px;border-radius:6px;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+
+/* now / AI band */
+.now{background:#0a5cff;color:#fff}
+.now .lede{color:#dbe6ff}
+.now .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.term{background:#0b1020;border-radius:14px;padding:18px 20px;font:14px/1.7 "JetBrains Mono",monospace;color:#cfe0ff;box-shadow:0 20px 40px -20px #0006;overflow-x:auto}
+.term .d{display:flex;gap:6px;margin-bottom:12px}.term .d i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.term .d i:nth-child(2){background:#febc2e}.term .d i:nth-child(3){background:#28c840}
+.term .p{color:#7fb0ff}.term .ok{color:#4ade80}.term .k{color:#ffb400}
+.term pre{margin:0;white-space:pre}
+.now ul{margin:18px 0 0;padding-left:20px}
+.now li{margin:6px 0}
+@media(max-width:860px){.now .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* repos */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.filters button{font:600 15px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button span{color:var(--mute);font-weight:500;margin-left:4px}
+.filters button[aria-pressed=true] span{color:inherit;opacity:.7}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px;margin-top:22px}
+.repo{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;background:var(--bg);transition:border-color .15s,transform .15s}
+.repo:hover{border-color:var(--ink);transform:translateY(-2px)}
+.repo .hd{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.repo .nm{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--mute);margin-top:2px}
+.repo .yr{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--mute);flex:none}
+.repo p{font-size:15px;color:var(--mute);margin-top:10px;flex:1}
+.repo .tags{margin-top:14px}
+.repo .cat{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;margin-top:14px}
+.repo .cat i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.more{margin-top:22px;color:var(--mute);font-size:15px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:28px 40px;margin-top:32px}
+.sk h3{display:flex;align-items:center;gap:10px;font-size:18px;padding-bottom:10px;border-bottom:4px solid var(--c)}
+.sk .tags span{font-size:13.5px;padding:5px 10px}
+
+/* creds */
+.creds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px;margin-top:28px}
+.cred{background:var(--card);border-radius:14px;padding:20px}
+.cred b{display:block;font-size:18px;margin-bottom:6px}
+.cred p{color:var(--mute);font-size:15px}
+.cred a{color:var(--blue);font-weight:600}
+
+/* contact */
+.contact{background:#111418;color:#f1f4f8}
+.contact .lede{color:#aab3c0}
+.contact .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin-top:28px}
+.contact a.c{display:block;padding:20px;border-radius:14px;border:1.5px solid #2b313b;text-decoration:none}
+.contact a.c:hover{border-color:#fff}
+.contact a.c small{display:block;color:#8d97a5;font-size:14px}
+.contact a.c b{font-size:17px;overflow-wrap:anywhere}
+footer{background:#111418;color:#8d97a5;font-size:14px;padding:22px max(5vw,16px);border-top:1px solid #2b313b}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@keyframes pulse{0%{r:9;opacity:.6}100%{r:22;opacity:0}}
+.pulse{animation:pulse 2s ease-out infinite}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>PT</i>Pankaj Tiwari</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li class="opt"><a href="#ai">AI work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li class="opt"><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap top">
+    <div>
+      <h1>Pankaj Tiwari</h1>
+      <p class="role">Principal Engineer <span>· Full Stack · AWS · AI agents</span></p>
+      <p class="lede">I design and build data platforms, APIs and web apps. Most of that has been in Java, Angular, Node.js and AWS CDK, for scientific, telecom, manufacturing and media-analytics clients. Today I lead engineering on CAS's Scientific Knowledge Platform and build agentic tools with the Claude Agent SDK and MCP.</p>
+      <div class="cta">
+        <a class="btn pri" href="#projects">View projects</a>
+        <a class="btn" href="https://www.linkedin.com/in/pankaj-tiwari-18168378" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/accessallow" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+      </div>
+    </div>
+    <div class="stats" aria-label="Career figures">
+      <div><b>11.5</b><span>years building software</span></div>
+      <div><b>7+</b><span>years leading teams of 4–6</span></div>
+      <div><b>30%</b><span>cloud cost cut on CAS Authority systems</span></div>
+      <div><b>170+</b><span>engineering interviews conducted</span></div>
+    </div>
+  </div>
+  <div class="metro">
+    <div class="wrap">
+      <svg id="map" role="img" aria-label="Career line: Tata Consultancy Services 2015, Cognizant 2019, Brillio 2020, ACSII 2022 to present, with a freelance PHP branch from 2015 to 2018"></svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Four companies, one through-line: shipping platforms</h2>
+    <p class="lede">I've moved from desktop reporting tools to cloud-native scientific platforms, and from individual contributor to tech lead along the way.</p>
+    <div class="xp" id="xp"></div>
+  </div>
+</section>
+
+<section class="band now" id="ai">
+  <div class="wrap grid">
+    <div>
+      <h2>Now building AI agents that read code like an engineer</h2>
+      <p class="lede">SKP SupportBot is an agentic L2 support bot for an enterprise scientific platform. When an issue comes in on Slack, it diagnoses the cause by reading across more than 120 repositories, 8 applications and the database, the way an engineer would.</p>
+      <ul>
+        <li>Claude Agent SDK with MCP tool servers for code, logs and data</li>
+        <li>TypeScript services deployed with AWS CDK</li>
+        <li>Prompt engineering, reverse engineering and legacy modernization with Claude Code</li>
+      </ul>
+    </div>
+    <div class="term" aria-label="Illustrative terminal session">
+      <div class="d"><i></i><i></i><i></i></div>
+<pre><span class="p">#support</span> @supportbot why is reaction export failing for batch 4471?
+<span class="k">▸ agent</span> searching 120+ repos via MCP …
+<span class="k">▸ agent</span> tracing export-service → ingest-api → db
+<span class="k">▸ agent</span> found: null structure id in row 18
+<span class="ok">✔ diagnosis</span> data issue, not a code regression.
+  suggested fix + owning team attached.</pre>
+    </div>
+    <p style="grid-column:1/-1;font-size:13.5px;color:#dbe6ff;margin-top:-8px">Terminal shows an illustrative session; real repositories and data are internal.</p>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Open source on GitHub</h2>
+    <p class="lede">These are personal and learning projects, from early PHP and Java work to Spring microservices, Docker toolkits and Angular frameworks. Each repo has a README with setup steps.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+    <div class="repos" id="repos"></div>
+    <p class="more">See everything at <a href="https://github.com/accessallow?tab=repositories">github.com/accessallow</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="skills" style="background:var(--card)">
+  <div class="wrap">
+    <h2>Toolbox</h2>
+    <p class="lede">Java is my primary stack. I've shipped production systems in most of what's listed here.</p>
+    <div class="skills" id="skills-list"></div>
+  </div>
+</section>
+
+<section class="band" id="creds">
+  <div class="wrap">
+    <h2>Certifications, talks and contributions</h2>
+    <div class="creds">
+      <div class="cred"><b>AWS Certified Developer – Associate</b><p>2022. Hands-on with CDK, ECS, ECR, CodePipeline, Kinesis and DynamoDB in production.</p></div>
+      <div class="cred"><b>Hackathon winner</b><p>Ciena / Blue Planet Hackathon 2022 with BPI CLI, a filesystem-style explorer for the application's logical model.</p></div>
+      <div class="cred"><b>Technical presenter</b><p>ACSII annual tech conference in 2023, 2024 and 2025. Frequently appreciated for engaging tech demos.</p></div>
+      <div class="cred"><b>Open-source fixes</b><p><a href="https://github.com/mtrdesign/mtr-datepicker/issues/23">MTR Datepicker bug fix</a>. Resolved CORS issues in Conductor-OSS orchestration APIs.</p></div>
+      <div class="cred"><b>B.E. Computer Science</b><p>Oriental Institute of Science &amp; Technology, Bhopal. 2015, CGPA 8.1.</p></div>
+      <div class="cred"><b>Global delivery</b><p>Clients across the US, UK and Australia. Onsite in Columbus, Ohio in 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="lede">I'm open to principal and lead engineering roles, platform modernization work and AI-agent projects.</p>
+    <div class="row">
+      <a class="c" href="mailto:pankajtiwarisagar@gmail.com"><small>Email</small><b>pankajtiwarisagar@gmail.com</b></a>
+      <a class="c" href="https://www.linkedin.com/in/pankaj-tiwari-18168378" rel="noopener"><small>LinkedIn</small><b>in/pankaj-tiwari-18168378</b></a>
+      <a class="c" href="https://github.com/accessallow" rel="noopener"><small>GitHub</small><b>@accessallow</b></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Pankaj Tiwari</span><span>Handwritten HTML &amp; CSS, hosted on GitHub Pages</span></div></footer>
+
+<script>
+{
+const C={tcs:'var(--red)',cog:'var(--amber)',bri:'var(--blue)',acs:'var(--green)',fr:'var(--black)'};
+
+const JOBS=[
+ {k:'acs',co:'ACSII',when:'Aug 2022 – present',role:'Principal Engineer · Tech Lead',client:'Partner: CAS.org (worldwide)',
+  sum:'Tech lead and hands-on contributor on Project Phoenix, CAS’s Scientific Knowledge Platform. I led the CAS Registry and CAS Reactions engineering and modernized the content acquisition and prep process. I\u2019ve also conducted 70+ external interviews.',
+  p:[
+   ['SKP SupportBot','AI','Agentic L2 support bot doing code-aware diagnosis over 120+ repositories, 8 apps and the database.',['TypeScript','Claude Agent SDK','MCP','AWS CDK','Slack']],
+   ['CAS Reactions','Lead · 5','Product tech lead for the Reaction Analysis Workbench: architecture, roadmap and delivery.',['Java','Node.js','Angular','AWS CDK','MarkLogic','Python']],
+   ['CAS Registry','Lead · 6','Built the Authority databases, ingestion pipelines, and the content search and delivery API, enabled the CAS Structure Editor, and built the AWS infrastructure.',['Java','Node.js','ECS','CodePipeline','MarkLogic','DynamoDB']],
+   ['Acquisition & Preparation','Lead · 4','Content ingestion pipeline on Kinesis Data Streams, a content query API in Express, and a control-panel dashboard.',['Kinesis','Node.js','Express','Angular','AWS CDK']],
+   ['Cloud Economics','30% saved','Cost trend charts, weekend shutdowns and architecture changes for the Authority Capabilities systems.',['AWS','Cost optimization']]
+  ]},
+ {k:'bri',co:'Brillio',when:'Mar 2020 – Aug 2022',role:'Full Stack Developer → Team Lead',client:'Client: Ciena / Blue Planet (US, UK, AUS)',
+  sum:'Built key features of Blue Planet Inventory, the telecom inventory planning and modeling product, and grew into team lead of a product engineering pod. I also conducted 100+ interviews.',
+  p:[
+   ['Blue Planet Inventory','','Connections, telco services and the metadata modeler; built a generic UI framework and simplified the connection pages.',['Angular','Spring MVC','Neo4j','PrimeNG']],
+   ['BPI CLI','Hackathon win','Command-line tool that explores the application’s logical model like a filesystem.',['Python','Neo4j']],
+   ['WSR Generator','','Pulls Jira data and renders the weekly status report for management as HTML.',['Java','FreeMarker','Jira API']]
+  ]},
+ {k:'cog',co:'Cognizant',when:'Jan 2019 – Feb 2020',role:'Developer',client:'Client: John Deere (US)',
+  sum:'Owned the data upload and migration framework for a large-scale John Deere program.',
+  p:[
+   ['File Upload Service','','S3-backed upload/download service handling multipart, chunked and concurrent uploads.',['Java','AWS S3','Spring','Hibernate']],
+   ['Migration 360','','Moved data and files from legacy systems to the new platform, with custom migration tooling.',['Java','S3','JCIFS','OpenStack Swift','Spring Boot','Angular']]
+  ]},
+ {k:'tcs',co:'Tata Consultancy Services',when:'Jun 2015 – Dec 2018',role:'Developer',client:'Client: Nielsen Engineering (US)',
+  sum:'Delivered 8 projects on the Nielsen platform, including web apps, desktop tools, REST middleware and build automation. I also handled client requirements, estimates and delivery plans.',
+  p:[
+   ['Claritas Segmentation','','Full stack on ExtJS 6.5 (Sencha Architect) with a Spring Boot middleware.',['ExtJS','Spring Boot']],
+   ['IntelOps REST middleware','','Jersey REST layer behind Nielsen’s operations-monitoring mobile app.',['Java','Jersey','JDBC']],
+   ['Analytics reporting tool','','Swing desktop app for social-media data analytics, with charts and Excel export.',['Swing','JFreeChart','Apache POI']],
+   ['Rostering & dashboards','','Call-centre shift allocation tool and an XML-API reporting dashboard.',['JSP','Hibernate','Angular 4']],
+   ['iOS SDK build automation','','Jenkins-driven build pipeline for Nielsen’s iOS SDK.',['Jenkins','Java']]
+  ]},
+ {k:'fr',co:'Freelance',when:'2015 – 2018',role:'PHP Full Stack',client:'Startups & small businesses in India',
+  sum:'Built and ran production web apps for small clients alongside my day job.',
+  p:[
+   ['Neighborhood App','2017–18','Laravel backend for a Pune startup.',['Laravel','AngularJS']],
+   ['JAT','2016','Advertising and e-commerce CMS for an agricultural startup.',['CodeIgniter','AngularJS']],
+   ['Sanchaar','2015','ERP for a retail business in Bhopal.',['CodeIgniter','AngularJS','Bootstrap']]
+  ]}
+];
+
+const SKILLS=[
+ ['Java & backend','var(--red)',['Java','Spring Boot','Spring MVC','Microservices','Quarkus','REST','Hibernate / JPA','JSP & Servlets','Swing','Jersey']],
+ ['Cloud & DevOps','var(--amber)',['AWS CDK','ECS / ECR','Kinesis','DynamoDB','S3','CodePipeline','CodeBuild','Jenkins','ArgoCD','GitLab CI','Docker']],
+ ['Frontend','var(--blue)',['Angular','TypeScript','AngularJS','ExtJS','PrimeNG','JavaScript','HTML5 / CSS','Bootstrap','React']],
+ ['Data','var(--green)',['MarkLogic','Neo4j','Oracle','PostgreSQL','MySQL','DynamoDB','H2']],
+ ['AI & automation','var(--black)',['Claude Agent SDK','Claude Code','MCP','Prompt engineering','Python','Node.js','Conductor-OSS']],
+ ['PHP & more','#8a5cf6',['PHP','Laravel','CodeIgniter','Ionic','Android','UML / StarUML','WordPress','Linux']]
+];
+
+const CATC={'AI & Tools':'var(--black)','Backend & Microservices':'var(--red)','Full Stack Apps':'var(--blue)','DevOps & Infra':'var(--amber)','Frontend':'#06b6d4','PHP & Freelance':'#8a5cf6','Learning & Experiments':'var(--green)'};
+const REPOS=[{"name": "MicroServices", "title": "Student Management Microservices", "summary": "A student-records domain split into Spring Boot services, with Eureka discovery, a Spring Cloud Gateway and a Hystrix-protected report aggregator. Everything is containerised with Docker Compose and paired with an Angular SPA.", "tech": ["Java", "Spring Boot", "Spring Cloud", "Eureka", "Spring Cloud Gateway", "Hystrix", "H2", "Docker"], "category": "Backend & Microservices", "year": 2022, "showcase": 4}, {"name": "Omega", "title": "Omega - Agile Project Planner", "summary": "A full-stack planner that models projects, releases, sprints and events as a Neo4j graph behind a token-secured Spring Boot API. An Angular 14 client offers CRUD screens and a tree-based Project Planner with online/offline health polling.", "tech": ["Java", "Spring Boot", "Spring Security", "Spring Data Neo4j", "Neo4j", "MySQL", "Angular", "TypeScript", "Bootstrap 5"], "category": "Full Stack Apps", "year": 2022, "showcase": 4}, {"name": "ERP", "title": "JAT - Agri Product Advertising & Inquiry CMS", "summary": "Freelance CMS and JSON backend for an agricultural startup that serves agri-input products targeted by crop, app screen and state/district/block, and lists the local dealers for each. It captures farmer inquiries and exports date- and region-filtered PDF reports with mPDF.", "tech": ["PHP", "CodeIgniter", "MySQL", "AngularJS", "Bootstrap", "mPDF"], "category": "PHP & Freelance", "year": 2017, "showcase": 4}, {"name": "ECApp", "title": "Sanchaar ERP (Retail Edition)", "summary": "Freelance ERP delivered in 2015 to an electronics store in Bhopal: products, suppliers, price mapping, purchases, stock warnings, seller-wise shopping lists and the Form 49 tax register. Built with CodeIgniter, AngularJS and DataTables, with lease-based licence activation.", "tech": ["PHP", "CodeIgniter", "AngularJS", "MySQL", "Bootstrap", "jQuery", "DataTables"], "category": "PHP & Freelance", "year": 2015, "showcase": 4}, {"name": "workbench-backend", "title": "Workbench Backend", "summary": "A Spring Boot 3 / Java 17 API demonstrating stateless JWT authentication with Spring Security 6, role-based endpoints for users and admins, BCrypt passwords and Swagger UI. The backend half of a full-stack starter paired with an Angular 18 frontend.", "tech": ["Java 17", "Spring Boot 3", "Spring Security", "JJWT", "Spring Data JPA", "H2", "springdoc-openapi"], "category": "Backend & Microservices", "year": 2025, "showcase": 3}, {"name": "workbench-frontend", "title": "AppDev Workbench (Frontend)", "summary": "An Angular 18 application shell for internal data-heavy tools: JWT login against a Spring Boot API, role-based redirect to admin/user dashboards, a guarded lazy-loaded feature module and a reusable base module of header, footer, toasts and status bar. Paired with workbench-backend.", "tech": ["Angular 18", "TypeScript", "PrimeNG", "Bootstrap 5", "RxJS", "Docker"], "category": "Frontend", "year": 2025, "showcase": 3}, {"name": "MicrosericeSPA", "title": "Student Management SPA (Angular)", "summary": "An Angular 12 single-page dashboard that manages students, subjects, registrations and exam marks through a Spring Cloud Gateway. It ships as an nginx Docker image within the microservices Compose stack.", "tech": ["Angular", "TypeScript", "RxJS", "Bootstrap", "nginx", "Docker"], "category": "Frontend", "year": 2022, "showcase": 3}, {"name": "PythonCLI", "title": "BPI Shell", "summary": "An interactive Python shell that lets engineers browse a Neo4j network-inventory graph like a file system (cd, ls, select) and inspect devices, ports, connections, networks and services as formatted tables. Built with Jignesh Patil and packaged as a standalone executable with PyInstaller.", "tech": ["Python 3.9", "Neo4j", "Cypher", "BeautifulTable", "PyInstaller"], "category": "AI & Tools", "year": 2022, "showcase": 3}, {"name": "WSRGenerator", "title": "WSR Generator", "summary": "A Java tool that automates the weekly status report: it pulls ticket details from the Jira REST API, groups them by epic, and renders a formatted HTML report with FreeMarker. Built at Brillio to replace a manual, weekly copy-paste chore.", "tech": ["Java 8", "Apache FreeMarker", "Gson", "Jira REST API", "Maven"], "category": "AI & Tools", "year": 2022, "showcase": 3}, {"name": "live-progress-monitor", "title": "Live Progress Monitor", "summary": "A Spring Boot STOMP broker and AngularJS dashboard that shows live progress bars for many parallel file-migration workers, grouped into tabs by application type. Includes an embeddable, fault-tolerant Java reporter client and a multi-threaded load simulator.", "tech": ["Java 8", "Spring Boot 2", "Spring WebSocket", "STOMP", "SockJS", "AngularJS", "Bootstrap"], "category": "Backend & Microservices", "year": 2019, "showcase": 3}, {"name": "Expenser", "title": "Expenser - Expense Monitor", "summary": "A personal expense tracker with per-user categories, one-click presets for recurring spends and a five-week spending chart, plus a link logger organised into chapters. Built in 2016 with CodeIgniter, AngularJS, Google Charts and RedBeanPHP.", "tech": ["PHP", "CodeIgniter", "AngularJS", "MySQL", "RedBeanPHP", "Google Charts", "Bootstrap"], "category": "PHP & Freelance", "year": 2016, "showcase": 3}, {"name": "docker-neo4j", "title": "Portable Neo4j Docker Database", "summary": "A reproducible local Neo4j 5.18 environment with APOC, persistent volumes and a seed-once entrypoint that loads the Northwind graph on first start. Includes build, run, logs, stop and cleanup scripts plus starter Cypher queries.", "tech": ["Neo4j 5", "Docker", "Docker Compose", "Cypher", "Bash"], "category": "DevOps & Infra", "year": 2026, "showcase": 2}, {"name": "docker-oracle", "title": "Oracle XE 21c Sample Schemas in Docker", "summary": "A containerized Oracle Database XE 21c that silently installs Oracle's HR and Customer Orders sample schemas on first boot, with simple lifecycle scripts. Handy for practising SQL/PL-SQL or testing JDBC code against a real Oracle instance.", "tech": ["Oracle Database XE 21c", "Docker", "SQL*Plus", "Bash"], "category": "DevOps & Infra", "year": 2026, "showcase": 2}, {"name": "candrive-repo", "title": "CanDrive: DMN Decision Service", "summary": "A DMN decision table compiled by Kogito into a Quarkus microservice with an auto-generated REST API, Swagger UI and OpenShift deployment scripts.", "tech": ["Java", "Quarkus", "Apache KIE", "Kogito", "DMN", "OpenShift"], "category": "Backend & Microservices", "year": 2025, "showcase": 2}, {"name": "NMQEngine", "title": "NMQEngine - Named Query Engine", "summary": "A small TypeScript/Express service that loads named SQL queries from an XML file and serves them as JSON over a single REST endpoint, filling placeholders from query-string parameters. A config-driven way to expose read-only MySQL data to frontends and reports.", "tech": ["Node.js", "TypeScript", "Express", "MySQL", "mysql2", "xml2js"], "category": "Backend & Microservices", "year": 2024, "showcase": 2}, {"name": "angular-rack-diagram", "title": "Angular Rack Diagram", "summary": "A proof of concept that renders an equipment rack, numbered rack units and devices with clearance buffers using Angular attribute bindings on raw SVG. Front/back/see-through view toggles explore how a network inventory UI could show rack elevations.", "tech": ["Angular", "TypeScript", "SVG"], "category": "Frontend", "year": 2022, "showcase": 2}, {"name": "flink-code", "title": "Apache Flink Examples", "summary": "Hands-on Apache Flink jobs in Java that cover the DataSet and DataStream APIs: word count, keyed aggregations, rolling reduce and all four join types, each with sample data.", "tech": ["Java", "Apache Flink", "Maven"], "category": "Learning & Experiments", "year": 2022, "showcase": 2}, {"name": "evolentSPA1", "title": "ContactManager SPA", "summary": "An Angular 6 single-page app for managing contacts, with add, edit, two-step delete and activate/deactivate flows. Built as a 2018 recruitment assignment, with all data persisted in browser localStorage.", "tech": ["Angular", "TypeScript", "localStorage"], "category": "Frontend", "year": 2018, "showcase": 2}, {"name": "notepad", "title": "Notepad", "summary": "A single-page notes app where colour-coded notes are organised into chapters, with an AngularJS UI calling a CodeIgniter 3 JSON API. It includes soft delete and a SQL schema.", "tech": ["PHP", "CodeIgniter 3", "AngularJS", "Bootstrap", "MySQL"], "category": "Learning & Experiments", "year": 2016, "showcase": 2}, {"name": "MobileStore", "title": "MobileStore", "summary": "An e-commerce web app for mobile phones with spec sheets, image zoom, a session cart, checkout and an SB Admin back office for orders. Built in 2015 with CodeIgniter and the RedBeanPHP ORM as a final-year engineering major project.", "tech": ["PHP", "CodeIgniter", "RedBeanPHP", "MySQL", "Bootstrap", "jQuery"], "category": "PHP & Freelance", "year": 2015, "showcase": 2}, {"name": "dept", "title": "Department Management System", "summary": "An early 2014 Java Swing desktop app for managing a department's students, monthly attendance and mid-semester marks, with hand-drawn Java2D bar charts and a MySQL/Hibernate backend.", "tech": ["Java", "Swing", "Hibernate", "MySQL", "Ant"], "category": "Learning & Experiments", "year": 2014, "showcase": 2}, {"name": "openSAPWeb", "title": "openSAPWeb - Business App Framework", "summary": "An early (2014) Java EE framework for login-protected business apps built from pluggable modules, with a front-controller servlet, module registry and Hibernate persistence. It ships with a working cheque-register module on MySQL.", "tech": ["Java", "Java Servlets", "JSP", "Hibernate", "MySQL", "Bootstrap 2", "Apache Ant", "Tomcat"], "category": "Learning & Experiments", "year": 2014, "showcase": 2}, {"name": "sanchaar", "title": "Sanchaar - College Communication Portal", "summary": "One of my first projects (2013-2014): a college intranet with separate student, teacher, HOD and director logins, internal messaging, a notice board, complaints, profiles and teacher-guardian assignment. Built with CodeIgniter and MySQL, with a full schema dump.", "tech": ["PHP", "CodeIgniter", "MySQL", "Bootstrap"], "category": "Learning & Experiments", "year": 2014, "showcase": 2}];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tags=a=>'<div class="tags">'+a.map(t=>`<span>${esc(t)}</span>`).join('')+'</div>';
+
+document.getElementById('xp').innerHTML=JOBS.map(j=>`
+<article class="job" style="--c:${C[j.k]}">
+ <div class="meta"><h3>${j.co}</h3><div class="when">${j.when}</div><div class="who">${j.role}<span>${j.client}</span></div></div>
+ <div><p class="sum">${j.sum}</p><div class="projs">${j.p.map(p=>`<div class="pj"><h4>${p[0]}${p[1]?`<em>${p[1]}</em>`:''}</h4><p>${p[2]}</p>${tags(p[3])}</div>`).join('')}</div></div>
+</article>`).join('');
+
+document.getElementById('skills-list').innerHTML=SKILLS.map(s=>`<div class="sk" style="--c:${s[1]}"><h3>${s[0]}</h3>${tags(s[2])}</div>`).join('');
+
+/* repo grid */
+const cats=['All',...Object.keys(CATC).filter(c=>REPOS.some(r=>r.category===c))];
+let cur='All';
+const fEl=document.getElementById('filters'),rEl=document.getElementById('repos');
+const drawRepos=()=>{
+ fEl.innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cur}">${esc(c)}<span>${c==='All'?REPOS.length:REPOS.filter(r=>r.category===c).length}</span></button>`).join('');
+ rEl.innerHTML=REPOS.filter(r=>cur==='All'||r.category===cur).map(r=>`
+ <a class="repo" href="https://github.com/accessallow/${esc(r.name)}" rel="noopener" style="--c:${CATC[r.category]||'var(--mute)'}">
+  <div class="hd"><div><h3>${esc(r.title)}</h3><div class="nm">accessallow/${esc(r.name)}</div></div><span class="yr">${esc(r.year)}</span></div>
+  <p>${esc(r.summary)}</p>${tags((r.tech||[]).slice(0,5))}
+  <span class="cat"><i></i>${esc(r.category)}</span>
+ </a>`).join('');
+};
+fEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawRepos();});
+drawRepos();
+
+/* metro career map */
+const svg=document.getElementById('map');
+const ST=[
+ {k:'tcs',y:'2015',co:'TCS',cl:'Nielsen · Java, ExtJS',t:0},
+ {k:'cog',y:'2019',co:'Cognizant',cl:'John Deere · S3, Spring',t:.36},
+ {k:'bri',y:'2020',co:'Brillio',cl:'Ciena · Angular, Neo4j',t:.47},
+ {k:'acs',y:'2022',co:'ACSII',cl:'CAS · AWS CDK, MarkLogic',t:.68},
+ {k:'acs',y:'now',co:'AI agents',cl:'Claude Agent SDK, MCP',t:1,now:1}
+];
+const draw=()=>{
+ const W=svg.clientWidth||900, narrow=W<640;
+ let out='';
+ if(!narrow){
+  const H=230,x0=60,x1=W-70,yA=150,yB=90,X=t=>x0+(x1-x0)*t;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+  /* main line segments with a 45° climb at 2020 */
+  const pts=ST.map((s,i)=>[X(s.t),i<2?yA:yB]);
+  const seg=(a,b,col)=>{const [ax,ay]=a,[bx,by]=b;let d=`M${ax},${ay}`;if(ay!==by){const dy=by-ay,mx=bx-Math.abs(dy)-20;d+=` L${mx},${ay} L${mx+Math.abs(dy)},${by} L${bx},${by}`;}else d+=` L${bx},${by}`;return `<path d="${d}" fill="none" stroke="${col}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`;};
+  for(let i=0;i<ST.length-1;i++)out+=seg(pts[i],pts[i+1],C[ST[i].k]);
+  /* freelance branch */
+  const fb=X(.32);out+=`<path d="M${X(0)},${yA} L${X(.04)},${yA} L${X(.04)+40},${yA+40} L${fb},${yA+40}" fill="none" stroke="${C.fr}" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round" stroke-linejoin="round"/>`;
+  out+=`<circle cx="${fb}" cy="${yA+40}" r="7" fill="var(--stn)" stroke="${C.fr}" stroke-width="4"/><text x="${fb+14}" y="${yA+45}" class="cl">Freelance PHP · 2015–18</text>`;
+  ST.forEach((s,i)=>{const [x,y]=pts[i],up=i%2===0;
+   if(s.now)out+=`<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${C.acs}" stroke-width="3" class="pulse"/>`;
+   out+=`<circle cx="${x}" cy="${y}" r="${s.now?11:9}" fill="${s.now?C.acs:'var(--stn)'}" stroke="var(--ink)" stroke-width="4"/>`;
+   const ty=up?y-58:y+30, anc=i===0?'start':(i===ST.length-1?'end':'middle'), tx=i===0?x-8:(i===ST.length-1?x+8:x);
+   out+=`<text x="${tx}" y="${ty}" text-anchor="${anc}" class="yr">${s.y}</text><text x="${tx}" y="${ty+19}" text-anchor="${anc}" class="co">${s.co}</text><text x="${tx}" y="${ty+37}" text-anchor="${anc}" class="cl">${s.cl}</text>`;
+  });
+ }else{
+  const H=ST.length*78+70,x=28;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+  const Y=i=>34+i*78;
+  for(let i=0;i<ST.length-1;i++)out+=`<path d="M${x},${Y(i)} L${x},${Y(i+1)}" stroke="${C[ST[i].k]}" stroke-width="9" stroke-linecap="round"/>`;
+  out+=`<path d="M${x},${Y(0)+20} L${x+24},${Y(0)+44} L${x+24},${Y(0)+60}" fill="none" stroke="${C.fr}" stroke-width="5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
+  ST.forEach((s,i)=>{const y=Y(i);
+   out+=`<circle cx="${x}" cy="${y}" r="${s.now?10:8}" fill="${s.now?C.acs:'var(--stn)'}" stroke="var(--ink)" stroke-width="4"/>`;
+   out+=`<text x="${x+26}" y="${y-6}" class="co">${s.co} <tspan class="yr">${s.y}</tspan></text><text x="${x+26}" y="${y+13}" class="cl">${s.cl}</text>`;});
+  out+=`<text x="${x+40}" y="${Y(0)+58}" class="cl">Freelance PHP · 2015–18</text>`;
+ }
+ svg.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
