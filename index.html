@@ -366,15 +366,15 @@ const draw=()=>{
  const W=svg.clientWidth||900, narrow=W<640;
  let out='';
  if(!narrow){
-  const H=230,x0=60,x1=W-70,yA=150,yB=90,X=t=>x0+(x1-x0)*t;
+  const H=256,x0=60,x1=W-70,yA=150,yB=90,X=t=>x0+(x1-x0)*t;
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
   /* main line segments with a 45° climb at 2020 */
   const pts=ST.map((s,i)=>[X(s.t),i<2?yA:yB]);
   const seg=(a,b,col)=>{const [ax,ay]=a,[bx,by]=b;let d=`M${ax},${ay}`;if(ay!==by){const dy=by-ay,mx=bx-Math.abs(dy)-20;d+=` L${mx},${ay} L${mx+Math.abs(dy)},${by} L${bx},${by}`;}else d+=` L${bx},${by}`;return `<path d="${d}" fill="none" stroke="${col}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`;};
   for(let i=0;i<ST.length-1;i++)out+=seg(pts[i],pts[i+1],C[ST[i].k]);
   /* freelance branch */
-  const fb=X(.32);out+=`<path d="M${X(0)},${yA} L${X(.04)},${yA} L${X(.04)+40},${yA+40} L${fb},${yA+40}" fill="none" stroke="${C.fr}" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round" stroke-linejoin="round"/>`;
-  out+=`<circle cx="${fb}" cy="${yA+40}" r="7" fill="var(--stn)" stroke="${C.fr}" stroke-width="4"/><text x="${fb+14}" y="${yA+45}" class="cl">Freelance PHP · 2015–18</text>`;
+  const fb=X(.2),bx=X(.04)+40;out+=`<path d="M${X(0)},${yA} L${X(.04)},${yA} L${bx},${yA+40} L${fb},${yA+40}" fill="none" stroke="${C.fr}" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round" stroke-linejoin="round"/>`;
+  out+=`<circle cx="${fb}" cy="${yA+40}" r="7" fill="var(--stn)" stroke="${C.fr}" stroke-width="4"/><text x="${bx}" y="${yA+90}" class="cl">Freelance PHP · 2015–18</text>`;
   ST.forEach((s,i)=>{const [x,y]=pts[i],up=i%2===0;
    if(s.now)out+=`<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${C.acs}" stroke-width="3" class="pulse"/>`;
    out+=`<circle cx="${x}" cy="${y}" r="${s.now?11:9}" fill="${s.now?C.acs:'var(--stn)'}" stroke="var(--ink)" stroke-width="4"/>`;
